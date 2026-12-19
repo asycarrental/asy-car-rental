@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASY CAR RENTAL | İstanbul Araç Kiralama</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
+.logo{font-size:25px;font-weight:bold}
+.logo span{color:#e32636}
+header a{color:white;text-decoration:none}
+.hero{padding:65px 7%;background:linear-gradient(110deg,#181818,#33090e)}
+.hero h1{font-size:42px;margin:0 0 15px}
+.hero h1 span{color:#f02b3b}
+.hero p{color:#ddd;font-size:17px}
+.section{padding:40px 7%}
+.section h2{font-size:28px}
+.cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.car{background:#202020;border-radius:12px;overflow:hidden;border:1px solid #333}
+.car img{width:100%;height:175px;object-fit:cover}
+.car div{padding:18px}
+.car h3{margin:0 0 8px}
+.car p{color:#bbb}
+.tag{color:#ff4050;font-size:13px}
+.booking{background:#202020;margin:20px 7%;padding:25px;border-radius:12px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+label{display:block;margin-bottom:7px;color:#ddd}
+input,select{width:100%;padding:13px;border-radius:7px;border:1px solid #555;background:#111;color:white}
+button{background:#e32636;color:white;border:0;padding:14px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
+.note{color:#aaa;font-size:13px}
+footer{text-align:center;padding:25px;color:#aaa;border-top:1px solid #333}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ASY <span>CAR RENTAL</span></div>
+<a href="#rezervasyon">Araç Kirala</a>
+</header>
+
+<section class="hero">
+<h1>İstanbul'da Yolculuğunuz <span>Bizimle Başlasın</span></h1>
+<p>Konforlu, güvenilir ve kolay araç kiralama.</p>
+<button onclick="document.getElementById('rezervasyon').scrollIntoView()">Hemen Rezervasyon Yap</button>
+</section>
+
+<section class="section">
+<h2>Araçlarımız</h2>
+<p>İhtiyacınıza uygun aracınızı seçin.</p>
+<div class="cars">
+<div class="car">
+<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=700" alt="SUV araç">
+<div><span class="tag">ŞEHİR İÇİ KONFOR</span><h3>Peugeot 2008</h3><p>Modern ve kullanışlı SUV</p></div>
+</div>
+<div class="car">
+<img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=700" alt="SUV araç">
+<div><span class="tag">KONFORLU SÜRÜŞ</span><h3>Peugeot 3008</h3><p>Geniş ve konforlu SUV</p></div>
+</div>
+<div class="car">
+<img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?w=700" alt="Aile aracı">
+<div><span class="tag">AİLELER İÇİN</span><h3>Peugeot 5008</h3><p>Geniş aileler için ideal</p></div>
+</div>
+</div>
+</section>
+
+<section class="booking" id="rezervasyon">
+<h2>Rezervasyon Talebi</h2>
+<p>Bilgilerinizi gönderin, talebinizi inceleyip sizinle iletişime geçelim.</p>
+<form onsubmit="alert('Rezervasyon talebiniz için teşekkür ederiz. Bu demo form henüz kayıt yapmıyor. Lütfen WhatsApp üzerinden iletişime geçin.');return false;">
+<div><label>Ad Soyad</label><input required placeholder="Adınız ve soyadınız"></div>
+<div><label>Telefon</label><input required type="tel" placeholder="Telefon numaranız"></div>
+<div><label>Araç</label><select><option>Peugeot 2008</option><option>Peugeot 3008</option><option>Peugeot 5008</option></select></div>
+<div><label>Alış Tarihi</label><input required type="datetime-local"></div>
+<div><label>İade Tarihi</label><input required type="datetime-local"></div>
+<div><label>Teslim Alma Yeri</label><input required placeholder="Havalimanı, otel veya adres"></div>
+<div><label>İade Yeri</label><input required placeholder="Havalimanı, otel veya adres"></div>
+<div style="align-self:end"><button type="submit">Talep Gönder</button></div>
+</form>
+<p class="note">Bu ilk taslakta form henüz rezervasyon kaydetmez. Yönetici onay sistemi sonraki aşamada eklenecek.</p>
+</section>
+
+<footer>© 2026 ASY CAR RENTAL | İstanbul</footer>
+</body>
+</html>
